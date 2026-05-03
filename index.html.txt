@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Learning Website</title>
+</head>
+<body>
+
+<h1>My Learning Website</h1>
+
+<p>Welcome to my personal learning website where I share what I am learning in web design.</p>
+
+<h2>About This Site</h2>
+<p>This site contains different pages explaining HTML basics.</p>
+
+<h2>Topics Covered</h2>
+<p>HTML tags, lists, formatting, and text elements.</p>
+
+<br>
+
+<hr>
+
+</body>
+</html>

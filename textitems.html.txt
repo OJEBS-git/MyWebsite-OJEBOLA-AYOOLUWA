@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Text Items</title>
+</head>
+<body>
+
+<h1>Text Elements</h1>
+
+<blockquote>
+This is a quoted text from another source.
+</blockquote>
+
+<hr>
+
+<p>Special characters: &copy; &amp; &lt; &gt;</p>
+
+<!-- This is a comment -->
+
+</body>
+</html>

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Details</title>
+</head>
+<body>
+
+<h2>HTML Basics</h2>
+
+<p><b>HTML</b> stands for <i>HyperText Markup Language</i>. It is used to create web pages.</p>
+
+<h3>Why Learn HTML?</h3>
+
+<p><u>HTML</u> is the foundation of all websites. It helps structure content.</p>
+
+</body>
+</html>

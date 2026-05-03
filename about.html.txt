@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About Me</title>
+</head>
+<body>
+
+<h1>About Me</h1>
+
+<p>My name is Ayooluwa. I am a student learning Web Design and Development.</p>
+
+<p>I enjoy creating websites and learning new technologies.<br>
+This course helps me understand HTML basics.</p>
+
+<p align="center">This paragraph is centered.</p>
+
+</body>
+</html>

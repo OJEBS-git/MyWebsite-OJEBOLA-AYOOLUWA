@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Topics</title>
+</head>
+<body>
+
+<h1>Topics I Am Learning</h1>
+
+<h2>Ordered List</h2>
+<ol type="1">
+    <li>HTML Basics</li>
+    <li>Text Formatting</li>
+    <li>Lists
+        <ol type="a">
+            <li>Ordered Lists</li>
+            <li>Unordered Lists</li>
+        </ol>
+    </li>
+</ol>
+
+<h2>Unordered List</h2>
+<ul style="list-style-type: square;">
+    <li>Tags</li>
+    <li>Attributes</li>
+    <li>Elements</li>
+</ul>
+
+</body>
+</html>
